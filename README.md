@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة upstash_vector للغة APL
 
 مكتبة upstash_vector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `upstash_vector`.
